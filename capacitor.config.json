@@ -1,0 +1,8 @@
+{
+  "appId": "com.maapapa.app142",
+  "appName": "142 MAAPAPA",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
